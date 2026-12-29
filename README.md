@@ -14,7 +14,7 @@ This is a research prototype. It extends the taxonomy and the score introduced i
 - **Compute budgets** for four edge devices.
 - **A working tool**: interactive ranking, custom weights, comparison, model profiles, and public review of new models.
 
-The site explains each change on its **What is new** page. Models and datasets are a selection.
+Models and datasets are a selection.
 
 | Input type | From SYNASC 2025 | Added |
 |---|---|---|

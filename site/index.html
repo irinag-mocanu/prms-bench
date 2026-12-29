@@ -32,7 +32,7 @@ main{padding-block:32px 64px}.lead{padding-bottom:18px;border-bottom:1px solid v
 @media(max-width:700px){.top .r{margin:0;order:2;margin-left:auto}.top .r>a:first-child{display:none}.top nav{order:3;width:100%}}
 </style>
 <header class="top"><div class="w"><a class="brand" href="#overview"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><g fill="#7dd3cc"><rect x="1" y="9" width="6" height="6" rx="1" opacity=".35"/><rect x="1" y="17" width="6" height="6" rx="1" opacity=".35"/><rect x="9" y="9" width="6" height="6" rx="1" opacity=".6"/><rect x="9" y="17" width="6" height="6" rx="1" opacity=".6"/><rect x="17" y="1" width="6" height="6" rx="1" fill="#fff"/><rect x="17" y="9" width="6" height="6" rx="1"/><rect x="17" y="17" width="6" height="6" rx="1"/></g></svg>PRMS Bench</a>
-<nav aria-label="Main"><a href="#overview" data-top="overview">Overview</a><a href="#leaderboard" data-top="har">HAR models</a><a href="#rubric" data-top="rubric">Rubric</a><a href="#extended" data-top="extended">What is new</a></nav>
+<nav aria-label="Main"><a href="#overview" data-top="overview">Overview</a><a href="#leaderboard" data-top="har">HAR models</a><a href="#rubric" data-top="rubric">Rubric</a></nav>
 <div class="r"><a id="repo" href="#overview">GitHub</a><a class="btn" href="#submit">Submit a model</a></div></div></header>
 <div class="sub" id="sub"><div class="w"><nav aria-label="HAR models"><a href="#leaderboard">Leaderboard</a><a href="#datasets">Datasets</a><a href="#compare">Compare</a><a href="#devices">Devices</a><a href="#submit">Submit</a><a href="#proposals">Proposals</a></nav></div></div>
 <main class="w">
@@ -47,7 +47,7 @@ main{padding-block:32px 64px}.lead{padding-bottom:18px;border-bottom:1px solid v
 <section data-v="overview"><div class="lead"><h1 id="hl">PRMS Bench</h1><p>PRMS Bench ranks human action recognition (HAR) models by how suitable they are for assistive systems: privacy first, then deployment readiness, then temporal and contextual understanding. Benchmark accuracy is shown, but never ranked.</p></div>
 <div class="card pad scroll"><div class="map" id="map"></div></div>
 <div class="stats" style="margin-top:20px"><div>Ranked models<b id="nall"></b></div><div>From SYNASC 2025<b id="npub"></b></div><div>Added in this prototype<b id="nsite"></b></div><div>Input types<b id="nmod"></b></div><div>Community<b id="nacc">0</b></div></div>
-<div class="row"><a class="btn p" href="#leaderboard">Open leaderboard</a><a class="lk" href="#datasets">Datasets</a><a class="lk" href="#compare">Compare</a><a class="lk" href="#devices">Devices</a><a class="lk" href="#extended">What is new since SYNASC 2025</a></div>
+<div class="row"><a class="btn p" href="#leaderboard">Open leaderboard</a><a class="lk" href="#datasets">Datasets</a><a class="lk" href="#compare">Compare</a><a class="lk" href="#devices">Devices</a></div>
 <h2>How a model is scored</h2><p class="mut">Four ordinal scores, each with written evidence from a paper, a report or public code. A separate label says how solid that evidence is. No model is run by this site.</p>
 <div class="ways"><div class="card pad"><h3>Privacy, weight 0.70</h3><p class="sm">How identifiable the input is, after any anonymization.</p></div><div class="card pad"><h3>Deployment, weight 0.20</h3><p class="sm">Full marks need both inference measured on a named edge device and assistive or naturalistic data.</p></div><div class="card pad"><h3>Temporal and context, 0.04999 each</h3><p class="sm">How well it reasons over time and uses its surroundings. Together they never outweigh one deployment step.</p></div></div>
 </section>
@@ -105,25 +105,6 @@ th button{all:unset;cursor:pointer;font-weight:600}th button:focus-visible{outli
 <h2>Classes</h2><div class="card scroll"><table><thead><tr><th>Class<th>PRMS<th>Privacy and deployment<th>Reading</thead><tbody><tr><td><b class="cl cA">A</b><td>0.90 to 1.00<td>P = 3, D = 2<td>Best candidates for privacy-critical homes, once validated for the application<tr><td><b class="cl cB">B</b><td>0.70 to under 0.90<td>P = 3, D = 0 or 1<td>Private, still needs field testing<tr><td><b class="cl cC">C</b><td>0.10 to under 0.65<td>All other combinations<td>Moderate privacy, or raw video with some validation<tr><td><b class="cl cD">D</b><td>0 to under 0.10<td>P = 1, D = 0<td>Research prototype on raw video</table></div>
 <h2>Evidence levels</h2><p>Published work scores models from their papers. This prototype also accepts models without one. The formula and criteria stay the same; the label tells you how solid the evidence is.</p><div class="card scroll" id="evt"></div><h2>Limits</h2><p>Scores are assigned by hand from published evidence. PRMS says nothing about accuracy, so read it together with the reported results. Accuracies obtained by cross-validation may be optimistic, especially on small datasets.</p></section>
 
-<style>
-.rs{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line)}.rs:last-child{border:0}.rs>b{grid-row:span 3}.rs a{text-decoration:none}.ln{display:grid;grid-template-columns:96px 1fr 104px;gap:10px;align-items:center;font-size:14px}.ln i{display:block;height:14px;border-radius:3px;min-width:2px}.ln span:last-child{font-variant-numeric:tabular-nums}.rs p{margin:2px 0 0;max-width:none;font-size:14px}@media(max-width:600px){.rs{grid-template-columns:1fr}.rs>b{grid-row:auto}.ln{grid-template-columns:84px 1fr 92px}}
-</style>
-<section data-v="extended" hidden><div class="lead"><h1>What this prototype adds to the SYNASC 2025 paper</h1><p class="mut">The paper introduced the taxonomy and the PRMS score, and applied them to five models. The prototype keeps the formula, the weights and the classes, makes the criteria stricter, and turns the tables into a tool.</p></div>
-<h2 style="margin-top:0">Four of the five published models get a new score</h2><p class="mut sm">PRMS from 0 to 1, with the published criteria and with the extended ones.</p><div class="card pad" id="rs"></div>
-<h2>Every type of input is now covered</h2><div class="card scroll" id="cv"></div>
-<h2>What changed</h2><div class="card scroll"><table><thead><tr><th>Aspect<th>SYNASC 2025<th>This prototype</thead><tbody>
-<tr><td><b>Privacy</b><td>Judged from the input modality and the anonymization technique<td>Judged only from what the network receives. Targets it predicts, such as pose, are not inputs
-<tr><td><b>Deployment 2</b><td>Validation in assistive settings, or efficiency shown on a wearable device<td>Both: inference measured on an edge device, and assistive or naturalistic data
-<tr><td><b>Deployment 1</b><td>Semi-naturalistic, pre-recorded data<td>Exactly one of the two conditions above. Web video benchmarks no longer count
-<tr><td><b>Temporal 1</b><td>Clips of about 1 to 3 seconds<td>Trimmed clips of any length
-<tr><td><b>Temporal 2</b><td>Capable of reasoning over long sequences<td>Evaluated on untrimmed or long-form video
-<tr><td><b>Formula</b><td>The final form is printed with the semantic term 0.09999·S/4<td>Corrected to 0.09998·S/2. The published scores already used the correct form
-<tr><td><b>Model scale</b><td>Number of parameters<td>Parameters, compute per pass, and budgets for four edge devices
-<tr><td><b>Evidence</b><td>Reasons given in the text<td>A reason for each of the four scores, and a label for how solid the source is
-<tr><td><b>Reported results</b><td>Accuracy and validation technique<td>Exact protocol, for example fine-tuned or linear probe. Results are listed, not ranked
-<tr><td><b>Weights</b><td>One weighting<td>Three presets and custom weights, to see how the ranking reacts
-<tr><td><b>Use</b><td>Tables in a paper<td>Interactive leaderboard, comparison, model profiles and downloads
-<tr><td><b>New models</b><td>Added by the authors<td>Anyone can propose one, with or without a paper; maintainers review it in public</table></div></section>
 <footer class="sm mut" style="border-top:1px solid var(--line);margin-top:48px;padding-top:16px"><p style="max-width:none">Research prototype. It extends the taxonomy and the PRMS score of D. Chiroiu-Jitianu, M. Nan, I. G. Mocanu, “Ethical and Practical Trade-Offs in Human Action Recognition Models for Assistive Systems”, SYNASC 2025, <a href="https://doi.org/10.1109/SYNASC69064.2025.00068">doi:10.1109/SYNASC69064.2025.00068</a>. Models and datasets are a selection. Page layout inspired by RoBench; not affiliated with it.</p></footer>
 </main>
 

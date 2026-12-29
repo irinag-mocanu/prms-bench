@@ -142,14 +142,10 @@ $('rb').innerHTML=`<table><thead><tr><th>Dimension<th>Score<th>Criterion</thead>
 
 $('evt').innerHTML=`<table><thead><tr><th>Label<th>Meaning<th>Ranked</thead><tbody>${Object.keys(EV).map(k=>`<tr><td><span class="ev">${EV[k][0]}</span><td>${EV[k][1]}<td>${k==='self'?'No':'Yes'}`).join('')}</table>`;
 
-// what is new
-$('rs').innerHTML=M.filter(m=>m.old).sort((a,b)=>Math.abs(sc(b)-sc(b.old))-Math.abs(sc(a)-sc(a.old))).map(m=>{const l=(t,x,c)=>`<div class="ln"><span>${t}</span><div style="background:var(--soft);border-radius:3px"><i style="width:${sc(x)*100}%;background:${c}"></i></div><span><b>${sc(x).toFixed(3)}</b> ${badge(cls(x))}</span></div>`;return `<div class="rs"><b>${link(m)}</b>${l('SYNASC',m.old,'var(--mut)')}${l('Prototype',m,'var(--teal)')}<p>${E(m.chg)}</p></div>`}).join('');
-$('cv').innerHTML=`<table><thead><tr><th>Input type<th>SYNASC 2025<th>Added</thead><tbody>${[...new Set(M.map(m=>m.mod))].map(k=>{const f=o=>M.filter(m=>m.mod===k&&!!m.old===o).map(link).join(', ')||'<span class="mut">none</span>';return `<tr><td><b>${E(k)}</b><td>${f(true)}<td>${f(false)}`}).join('')}</table>`;
-
 // routing
 let last='';const cur1=(a,on)=>on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
 function route(){let h=location.hash.slice(1)||'overview',v=h;if(h.startsWith('model-')){v='model';if(!mpage(h.slice(6)))v='leaderboard'}else if(h.startsWith('dataset-')){v='dataset';if(!dpage(h.slice(8)))v='datasets'}
-if(!document.querySelector(`[data-v="${v}"]`))v='overview';document.querySelectorAll('[data-v]').forEach(s=>s.hidden=s.dataset.v!==v);const top=['overview','rubric','extended'].includes(v)?v:'har';$('sub').hidden=top!=='har';
+if(!document.querySelector(`[data-v="${v}"]`))v='overview';document.querySelectorAll('[data-v]').forEach(s=>s.hidden=s.dataset.v!==v);const top=['overview','rubric'].includes(v)?v:'har';$('sub').hidden=top!=='har';
 document.querySelectorAll('[data-top]').forEach(a=>cur1(a,a.dataset.top===top));const s={model:'leaderboard',dataset:'datasets'}[v]||v;document.querySelectorAll('#sub a').forEach(a=>cur1(a,a.hash==='#'+s));
 if(v==='compare')cmp();if(v==='devices')devs();if(h!==last){if(last)scrollTo(0,0);last=h}}
 addEventListener('hashchange',route);map();board();fill();route();
