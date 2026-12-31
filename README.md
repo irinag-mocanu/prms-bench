@@ -2,29 +2,17 @@
 
 A leaderboard of human action recognition (HAR) models for assistive systems. It ranks models by PRMS, a score that puts privacy first, then deployment readiness, then temporal modeling and contextual awareness. Reported accuracy is shown, but never ranked.
 
-This is a research prototype. It extends the taxonomy and the score introduced in:
+This is a research prototype. Models and datasets are a selection.
 
-> D. Chiroiu-Jitianu, M. Nan, I. G. Mocanu, "Ethical and Practical Trade-Offs in Human Action Recognition Models for Assistive Systems", SYNASC 2025, pp. 465–473. [doi:10.1109/SYNASC69064.2025.00068](https://doi.org/10.1109/SYNASC69064.2025.00068)
-
-## What it adds
-
-- **Stricter criteria.** Privacy is judged only from what the network receives. Full deployment marks need both a measurement on an edge device and assistive or naturalistic data. The formula, the weights and the classes stay the same.
-- **New scores.** Four of the five published models change score; PO-GUISE moves from class A to C and Video-LLaVA from C to D.
-- **Seven types of input**, up from the three groups in the paper.
-- **Compute budgets** for four edge devices.
-- **A working tool**: interactive ranking, custom weights, comparison, model profiles, and public review of new models.
-
-Models and datasets are a selection.
-
-| Input type | From SYNASC 2025 | Added |
-|---|---|---|
-| Raw video | PO-GUISE, VideoMAE-V2 | TimeSformer, SlowFast, FlattenSwin-V2 |
-| Raw video with flow or masks | | I3D, OMI |
-| Vision-language | InternVideo2, Video-LLaVA | |
-| RGB, depth and skeleton | | PRECIS-AutoML |
-| Skeleton | | PoseConv3D |
-| Anonymized or encrypted video | LearnableCube | SPAct |
-| Wearable sensor | | DeepConvLSTM, MARS |
+| Input type | Models |
+|---|---|
+| Raw video | PO-GUISE, VideoMAE-V2, TimeSformer, SlowFast, FlattenSwin-V2 |
+| Raw video with flow or masks | I3D, OMI |
+| Vision-language | InternVideo2, Video-LLaVA |
+| RGB, depth and skeleton | PRECIS-AutoML |
+| Skeleton | PoseConv3D |
+| Anonymized or encrypted video | LearnableCube, SPAct |
+| Wearable sensor | DeepConvLSTM, MARS |
 
 ## Propose a model
 

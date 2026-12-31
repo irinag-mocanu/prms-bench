@@ -1,17 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the paper that defines the taxonomy and the PRMS score."
+message: "If you use this software, please cite it as below."
 title: "PRMS Bench"
 type: software
-authors: &a
+authors:
   - { family-names: Chiroiu-Jitianu, given-names: Doina }
   - { family-names: Nan, given-names: Mihai }
   - { family-names: Mocanu, given-names: Irina Georgiana }
-preferred-citation:
-  type: conference-paper
-  title: "Ethical and Practical Trade-Offs in Human Action Recognition Models for Assistive Systems"
-  authors: *a
-  year: 2025
-  doi: 10.1109/SYNASC69064.2025.00068
-  start: 465
-  end: 473
-  collection-title: "27th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing (SYNASC 2025)"

@@ -40,7 +40,7 @@ class Status(unittest.TestCase):
         self.assertEqual(self.run1(issue(labels=["accepted"], by="ana"), allow_self=True)[0][0]["status"], "accepted")
     def test_curated_names(self):
         names = B.curated()
-        self.assertEqual(len(names), (B.ROOT / "site/data/models.js").read_text(encoding="utf-8").count(" src: "))   # every entry is found
+        self.assertEqual(len(names), (B.ROOT / "site/data/models.js").read_text(encoding="utf-8").count(" why: ["))   # every entry is found
         self.assertEqual(len(names), len({B.key(n) for n in names}))
 
 
