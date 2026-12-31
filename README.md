@@ -1,4 +1,4 @@
-# PRMS Bench
+# PRMS-Bench
 
 A leaderboard of human action recognition (HAR) models for assistive systems. It ranks models by PRMS, a score that puts privacy first, then deployment readiness, then temporal modeling and contextual awareness. Reported accuracy is shown, but never ranked.
 

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>PRMS Bench</title>
+<title>PRMS-Bench</title>
 <meta name="description" content="Leaderboard of human action recognition models scored on privacy, deployment readiness, temporal modeling and context. Submit a model for review.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
@@ -31,7 +31,7 @@ button,select,input,textarea{font:inherit;color:inherit}select,input:not([type=r
 main{padding-block:32px 64px}.lead{padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:22px}.lead p:last-child{margin:0}
 @media(max-width:700px){.top .r{margin:0;order:2;margin-left:auto}.top .r>a:first-child{display:none}.top nav{order:3;width:100%}}
 </style>
-<header class="top"><div class="w"><a class="brand" href="#overview"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><g fill="#7dd3cc"><rect x="1" y="9" width="6" height="6" rx="1" opacity=".35"/><rect x="1" y="17" width="6" height="6" rx="1" opacity=".35"/><rect x="9" y="9" width="6" height="6" rx="1" opacity=".6"/><rect x="9" y="17" width="6" height="6" rx="1" opacity=".6"/><rect x="17" y="1" width="6" height="6" rx="1" fill="#fff"/><rect x="17" y="9" width="6" height="6" rx="1"/><rect x="17" y="17" width="6" height="6" rx="1"/></g></svg>PRMS Bench</a>
+<header class="top"><div class="w"><a class="brand" href="#overview"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><g fill="#7dd3cc"><rect x="1" y="9" width="6" height="6" rx="1" opacity=".35"/><rect x="1" y="17" width="6" height="6" rx="1" opacity=".35"/><rect x="9" y="9" width="6" height="6" rx="1" opacity=".6"/><rect x="9" y="17" width="6" height="6" rx="1" opacity=".6"/><rect x="17" y="1" width="6" height="6" rx="1" fill="#fff"/><rect x="17" y="9" width="6" height="6" rx="1"/><rect x="17" y="17" width="6" height="6" rx="1"/></g></svg>PRMS-Bench</a>
 <nav aria-label="Main"><a href="#overview" data-top="overview">Overview</a><a href="#leaderboard" data-top="har">HAR models</a><a href="#rubric" data-top="rubric">Rubric</a></nav>
 <div class="r"><a id="repo" href="#overview">GitHub</a><a class="btn" href="#submit">Submit a model</a></div></div></header>
 <div class="sub" id="sub"><div class="w"><nav aria-label="HAR models"><a href="#leaderboard">Leaderboard</a><a href="#datasets">Datasets</a><a href="#compare">Compare</a><a href="#devices">Devices</a><a href="#submit">Submit</a><a href="#proposals">Proposals</a></nav></div></div>
@@ -46,7 +46,7 @@ main{padding-block:32px 64px}.lead{padding-bottom:18px;border-bottom:1px solid v
 .stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin:14px 0 18px}.stats div{font-size:14px;color:var(--mut)}.stats b{display:block;font-size:22px;line-height:1.2;color:var(--ink)}.row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:14px}
 </style>
-<section data-v="overview"><div class="lead"><h1 id="hl">PRMS Bench</h1><p>PRMS Bench ranks human action recognition (HAR) models by how suitable they are for assistive systems. The Privacy-Conscious Readiness and Modality Semantics (PRMS) score puts privacy first, then deployment readiness, then temporal and contextual understanding. Benchmark accuracy is shown, but never ranked.</p></div>
+<section data-v="overview"><div class="lead"><h1 id="hl">PRMS-Bench</h1><p>PRMS-Bench ranks human action recognition (HAR) models by how suitable they are for assistive systems. The Privacy-Conscious Readiness and Modality Semantics (PRMS) score puts privacy first, then deployment readiness, then temporal and contextual understanding. Benchmark accuracy is shown, but never ranked.</p></div>
 <div class="card pad"><div class="scroll"><div class="map" id="map"></div></div>
 <h2 style="margin:22px 0 12px;font-size:16px">What the classes mean</h2><dl class="kl">
 <div><dt><b class="cl cA">A</b><span class="rg">PRMS 0.90 to 1.00</span></dt><dd>High privacy, fully tested.</dd></div>
