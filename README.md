@@ -4,6 +4,10 @@ A leaderboard of human action recognition (HAR) models for assistive systems. It
 
 This is a research prototype. Models and datasets are a selection.
 
+The taxonomy and the PRMS score were introduced in:
+
+> D. Chiroiu-Jitianu, M. Nan, I. G. Mocanu, "Ethical and Practical Trade-Offs in Human Action Recognition Models for Assistive Systems", SYNASC 2025, pp. 465–473. [doi:10.1109/SYNASC69064.2025.00068](https://doi.org/10.1109/SYNASC69064.2025.00068)
+
 | Input type | Models |
 |---|---|
 | Raw video | PO-GUISE, VideoMAE-V2, TimeSformer, SlowFast, FlattenSwin-V2 |
