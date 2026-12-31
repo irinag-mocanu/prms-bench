@@ -18,13 +18,13 @@ Models and datasets are a selection.
 
 | Input type | From SYNASC 2025 | Added |
 |---|---|---|
-| Raw video | PO-GUISE, VideoMAE-V2 | |
-| Raw video with optical flow | | I3D |
+| Raw video | PO-GUISE, VideoMAE-V2 | TimeSformer, SlowFast, FlattenSwin-V2 |
+| Raw video with flow or masks | | I3D, OMI |
 | Vision-language | InternVideo2, Video-LLaVA | |
 | RGB, depth and skeleton | | PRECIS-AutoML |
 | Skeleton | | PoseConv3D |
-| Anonymized or encrypted video | LearnableCube | |
-| Wearable sensor | | DeepConvLSTM |
+| Anonymized or encrypted video | LearnableCube | SPAct |
+| Wearable sensor | | DeepConvLSTM, MARS |
 
 ## Propose a model
 

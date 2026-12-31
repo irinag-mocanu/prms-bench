@@ -38,7 +38,10 @@ class Status(unittest.TestCase):
         for i, k in [(issue(labels=["accepted"], by="ana"), {}), (issue(labels=["accepted"], edited="2026-01-03"), {}), (issue(labels=["accepted"]), {"taken": ["testnet"]})]:
             rows, keep, _ = self.run1(i, **k); self.assertIn("blocked", rows[0]); self.assertEqual(keep, {})
         self.assertEqual(self.run1(issue(labels=["accepted"], by="ana"), allow_self=True)[0][0]["status"], "accepted")
-    def test_curated_names(self): self.assertEqual(len(B.curated()), 9)
+    def test_curated_names(self):
+        names = B.curated()
+        self.assertEqual(len(names), (B.ROOT / "site/data/models.js").read_text(encoding="utf-8").count(" src: "))   # every entry is found
+        self.assertEqual(len(names), len({B.key(n) for n in names}))
 
 
 if __name__ == "__main__":
